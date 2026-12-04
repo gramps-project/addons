@@ -709,11 +709,11 @@
 ]
 },
 {
-"n": "Gramps Web Sync",
+"n": "Synchronizace s Gramps Web",
 "i": "gramps_web_sync",
 "t": 2,
-"d": "Synchronizes a local database with a Gramps Web instance.",
-"v": "1.5.9",
+"d": "Synchronizuje m\u00edstn\u00ed datab\u00e1zi s instanc\u00ed Gramps Web.",
+"v": "1.5.10",
 "g": "6.1",
 "s": 3,
 "z": "GrampsWebSync.addon.tgz",
