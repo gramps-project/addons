@@ -1642,11 +1642,11 @@
 "a": 2
 },
 {
-"n": "Gram.py Script",
+"n": "Skript Gram.py",
 "i": "Grampy Script",
 "t": 10,
-"d": "Run a special Gramps Python script",
-"v": "0.0.11",
+"d": "Spustit speci\u00e1ln\u00ed skript v Pythonu pro Gramps",
+"v": "0.0.13",
 "g": "6.1",
 "s": 3,
 "z": "GrampyScript.addon.tgz",

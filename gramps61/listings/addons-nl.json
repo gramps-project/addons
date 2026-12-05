@@ -1646,7 +1646,7 @@
 "i": "Grampy Script",
 "t": 10,
 "d": "Een speciaal Gramps Python script uitvoeren",
-"v": "0.0.11",
+"v": "0.0.13",
 "g": "6.1",
 "s": 3,
 "z": "GrampyScript.addon.tgz",

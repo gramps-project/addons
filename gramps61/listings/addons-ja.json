@@ -1646,7 +1646,7 @@
 "i": "Grampy Script",
 "t": 10,
 "d": "\u7279\u5225\u306aGramps Python\u30b9\u30af\u30ea\u30d7\u30c8\u3092\u5b9f\u884c",
-"v": "0.0.11",
+"v": "0.0.13",
 "g": "6.1",
 "s": 3,
 "z": "GrampyScript.addon.tgz",
