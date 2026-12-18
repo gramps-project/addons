@@ -934,6 +934,31 @@
 "a": 1
 },
 {
+"n": "Typst source",
+"i": "typstdoc",
+"t": 5,
+"d": "Generates documents as Typst source (.typ), with images in a folder next to it. Compile them with Typst to get a PDF.",
+"v": "1.0.1",
+"g": "6.0",
+"s": 0,
+"z": "TypstDoc.addon.tgz",
+"h": "Addon:TypstDoc"
+},
+{
+"n": "PDF document (Typst)",
+"i": "typstpdfdoc",
+"t": 5,
+"d": "Generates documents in PDF format (.pdf), typeset by Typst.",
+"v": "1.0.1",
+"g": "6.0",
+"s": 0,
+"z": "TypstDoc.addon.tgz",
+"re": [
+"typst"
+],
+"h": "Addon:TypstDoc"
+},
+{
 "n": "\u041f\u0430\u043a\u0435\u0442 \u043f\u0456\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u043d\u044f \u0434\u043e \u0432\u0435\u0431\u0441\u0430\u0439\u0442\u0456\u0432 \u041d\u0456\u043c\u0435\u0447\u0447\u0438\u043d\u0438",
 "i": "DE Web Connect Pack",
 "t": 6,

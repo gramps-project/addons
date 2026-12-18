@@ -982,6 +982,31 @@
 "a": 1
 },
 {
+"n": "Typst source",
+"i": "typstdoc",
+"t": 5,
+"d": "Generates documents as Typst source (.typ), with images in a folder next to it. Compile them with Typst to get a PDF.",
+"v": "1.0.1",
+"g": "6.1",
+"s": 0,
+"z": "TypstDoc.addon.tgz",
+"h": "Addon:TypstDoc"
+},
+{
+"n": "PDF document (Typst)",
+"i": "typstpdfdoc",
+"t": 5,
+"d": "Generates documents in PDF format (.pdf), typeset by Typst.",
+"v": "1.0.1",
+"g": "6.1",
+"s": 0,
+"z": "TypstDoc.addon.tgz",
+"re": [
+"typst"
+],
+"h": "Addon:TypstDoc"
+},
+{
 "n": "DE Web Connect zbirka",
 "i": "DE Web Connect Pack",
 "t": 6,
