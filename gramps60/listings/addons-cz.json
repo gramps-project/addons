@@ -65,11 +65,11 @@
 "h": "Addon:DynamicWeb_report"
 },
 {
-"n": "Ancestor Tree Expanded",
+"n": "Roz\u0161\u00ed\u0159en\u00fd strom p\u0159edk\u016f",
 "i": "ExpandedAncestorTree",
 "t": 0,
-"d": "Expanded Ancestor Graph showing direct ancestors, siblings, cousins and spouses.",
-"v": "1.0.4",
+"d": "Roz\u0161\u00ed\u0159en\u00fd graf p\u0159edk\u016f zobrazuj\u00edc\u00ed p\u0159\u00edm\u00e9 p\u0159edky, sourozence, bratrance, sest\u0159enice a partnery.",
+"v": "1.0.6",
 "g": "6.0",
 "s": 3,
 "z": "ExpandedAncestorTree.addon.tgz",

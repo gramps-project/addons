@@ -65,11 +65,11 @@
 "h": "Addon:DynamicWeb_report"
 },
 {
-"n": "Ancestor Tree Expanded",
+"n": "Expanderat f\u00f6rf\u00e4derstr\u00e4d",
 "i": "ExpandedAncestorTree",
 "t": 0,
-"d": "Expanded Ancestor Graph showing direct ancestors, siblings, cousins and spouses.",
-"v": "1.0.4",
+"d": "Expanderad f\u00f6rf\u00e4dersgraf som visar direkta f\u00f6rf\u00e4der, syskon, kusiner och makar.",
+"v": "1.0.6",
 "g": "6.0",
 "s": 3,
 "z": "ExpandedAncestorTree.addon.tgz",

@@ -65,11 +65,11 @@
 "h": "Addon:DynamicWeb_report"
 },
 {
-"n": "Ancestor Tree Expanded",
+"n": "Laajennettu esivanhempien puu",
 "i": "ExpandedAncestorTree",
 "t": 0,
-"d": "Expanded Ancestor Graph showing direct ancestors, siblings, cousins and spouses.",
-"v": "1.0.4",
+"d": "Laajennettu esivanhempien kaavio n\u00e4ytt\u00e4en suorat esivanhemmat, sisarukset, serkut ja puolisot.",
+"v": "1.0.6",
 "g": "6.0",
 "s": 3,
 "z": "ExpandedAncestorTree.addon.tgz",
