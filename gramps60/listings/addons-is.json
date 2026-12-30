@@ -1603,6 +1603,17 @@
 "a": 1
 },
 {
+"n": "Irish Townlands",
+"i": "IrishTownlands",
+"t": 10,
+"d": "Find townlands matching the selected place in a local Townlands.ie file.",
+"v": "1.0.1",
+"g": "6.0",
+"s": 3,
+"z": "IrishTownlands.addon.tgz",
+"h": "Addon:Irish_Townlands"
+},
+{
 "n": "S\u00ed\u00f0asta breyting",
 "i": "LastChangeGramplet",
 "t": 10,

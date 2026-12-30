@@ -1603,6 +1603,17 @@
 "a": 1
 },
 {
+"n": "Irish Townlands",
+"i": "IrishTownlands",
+"t": 10,
+"d": "Find townlands matching the selected place in a local Townlands.ie file.",
+"v": "1.0.1",
+"g": "6.0",
+"s": 3,
+"z": "IrishTownlands.addon.tgz",
+"h": "Addon:Irish_Townlands"
+},
+{
 "n": "\u041f\u043e\u0441\u043b\u0435\u0434\u045a\u0430 \u0438\u0437\u043c\u0435\u043d\u0430",
 "i": "LastChangeGramplet",
 "t": 10,

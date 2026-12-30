@@ -1715,6 +1715,17 @@
 "a": 1
 },
 {
+"n": "Irish Townlands",
+"i": "IrishTownlands",
+"t": 10,
+"d": "Find townlands matching the selected place in a local Townlands.ie file.",
+"v": "1.0.1",
+"g": "6.1",
+"s": 3,
+"z": "IrishTownlands.addon.tgz",
+"h": "Addon:Irish_Townlands"
+},
+{
 "n": "Thay \u0111\u1ed5i l\u1ea7n cu\u1ed1i ",
 "i": "LastChangeGramplet",
 "t": 10,
